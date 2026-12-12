@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEWALL — outrun the flood through 5 sinking mazes</title>
+<meta name="description" content="TIDEWALL: a flooded-temple maze game. 3 tools, 1 exit, every wrong turn costs air. Brass keys, bubble vents and current whirlpools across 5 sinking chambers.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #04141f;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #stage {
+    width: min(100vw, calc(100vh * 1280 / 800));
+    height: min(100vh, calc(100vw * 800 / 1280));
+    display: block;
+    cursor: pointer;
+    box-shadow: 0 0 60px rgba(30, 130, 220, 0.25);
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
